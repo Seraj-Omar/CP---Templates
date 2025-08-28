@@ -1,1 +1,1 @@
-# CP---Templates
+# CP-Templates
